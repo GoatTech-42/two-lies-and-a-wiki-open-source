@@ -1,0 +1,112 @@
+[
+  {
+    "id": "r1700000000000",
+    "pages": [
+      {
+        "title": "The year 1900",
+        "text": "In the Gregorian calendar, 1900 was not a leap year. A century year gets an extra day only when its year number can also be divided evenly by 400.",
+        "real": true
+      },
+      {
+        "title": "The year 1900 (decoy 1)",
+        "text": "The year 1900 was a leap year because every year ending in 00 takes priority over the four-year cycle.",
+        "real": false
+      },
+      {
+        "title": "The year 1900 (decoy 2)",
+        "text": "In the Gregorian calendar, century years have two leap days instead of one.",
+        "real": false
+      }
+    ],
+    "answer": 0,
+    "source": "Original sample written for this demo"
+  },
+  {
+    "id": "r1700000000001",
+    "pages": [
+      {
+        "title": "An octopus (decoy 1)",
+        "text": "An octopus has a small heart at the tip of each of its eight arms, but no central heart.",
+        "real": false
+      },
+      {
+        "title": "An octopus",
+        "text": "An octopus has three hearts. Two send blood through its gills, and the third sends blood around the rest of its body.",
+        "real": true
+      },
+      {
+        "title": "An octopus (decoy 2)",
+        "text": "An octopus breathes using lungs and has a two-chambered heart like a typical fish.",
+        "real": false
+      }
+    ],
+    "answer": 1,
+    "source": "Original sample written for this demo"
+  },
+  {
+    "id": "r1700000000002",
+    "pages": [
+      {
+        "title": "Light from the Sun (decoy 1)",
+        "text": "Sunlight takes about eight hours to reach Earth because light travels more slowly beyond the atmosphere.",
+        "real": false
+      },
+      {
+        "title": "Light from the Sun (decoy 2)",
+        "text": "The time sunlight takes to reach Earth is exactly one minute throughout the year.",
+        "real": false
+      },
+      {
+        "title": "Light from the Sun",
+        "text": "Sunlight takes a little over eight minutes to reach Earth on average. The exact time varies slightly as Earth moves through its orbit.",
+        "real": true
+      }
+    ],
+    "answer": 2,
+    "source": "Original sample written for this demo"
+  },
+  {
+    "id": "r1700000000003",
+    "pages": [
+      {
+        "title": "A hexagon",
+        "text": "A simple hexagon has six edges. Its interior angles add up to 720 degrees, even if its sides are different lengths.",
+        "real": true
+      },
+      {
+        "title": "A hexagon (decoy 1)",
+        "text": "A hexagon is defined by seven edges and can have interior angles that sum to 900 degrees.",
+        "real": false
+      },
+      {
+        "title": "A hexagon (decoy 2)",
+        "text": "Every hexagon has six equal sides, and no unequal-sided hexagon can be drawn.",
+        "real": false
+      }
+    ],
+    "answer": 0,
+    "source": "Original sample written for this demo"
+  },
+  {
+    "id": "r1700000000004",
+    "pages": [
+      {
+        "title": "Sound in a vacuum (decoy 1)",
+        "text": "Ordinary sound travels faster through a perfect vacuum because it loses less energy to air resistance.",
+        "real": false
+      },
+      {
+        "title": "Sound in a vacuum",
+        "text": "Ordinary sound cannot travel through a perfect vacuum because there are no particles to pass the pressure changes along.",
+        "real": true
+      },
+      {
+        "title": "Sound in a vacuum (decoy 2)",
+        "text": "Ordinary sound crosses a vacuum by generating a new wave whenever it reaches a shadow.",
+        "real": false
+      }
+    ],
+    "answer": 1,
+    "source": "Original sample written for this demo"
+  }
+]
